@@ -1,0 +1,27 @@
+# 操り継ぐ
+
+> 1976年のポルシェ934から最新のマシンまで。いま組んで走らせたいタミヤのRCカーを、カテゴリ・シャーシ・年代で横断するキュレーションサイト。全車種名簿はタミヤ公式の発売情報で年月を確かめています。
+
+- 公開URL: https://rc.napoblog.com/
+- 運営: [ナポブログ](https://napoblog.com/)
+
+## 主なページ
+
+- [トップ](https://rc.napoblog.com/)
+- [マシン一覧(厳選)](https://rc.napoblog.com/kits)
+- [年表](https://rc.napoblog.com/timeline)
+- [シャーシガイド](https://rc.napoblog.com/chassis)
+- [全車種名簿](https://rc.napoblog.com/catalog)
+- [特集](https://rc.napoblog.com/posts)
+- [検索](https://rc.napoblog.com/search)
+- [このサイトについて](https://rc.napoblog.com/pages/about)
+
+## 機械可読データ
+
+- [サイトマップ](https://rc.napoblog.com/sitemap.xml)
+- [全車種名簿のサイトマップ](https://rc.napoblog.com/sitemap-catalog.xml)
+- [RSSフィード](https://rc.napoblog.com/rss.xml)
+
+最終更新: 2026-12-15
+
+<!-- aio-generated -->
